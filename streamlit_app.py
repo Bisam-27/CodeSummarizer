@@ -50,7 +50,7 @@ st.write("Upload your trained BiLSTM model `.pth` and summarize your code automa
 st.sidebar.header("⚙️ Model Settings")
 MODEL_PATH = st.sidebar.text_input(
     "Enter model path (.pth):",
-    value=r"C:\Users\BISAM AHMAD\Downloads\completed_bilstm_model.pth"
+    value=r"completed_bilstm_model.pth"
 )
 
 # --------------------------
